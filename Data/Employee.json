@@ -1,0 +1,28 @@
+[
+  {
+    "id": 123,
+    "name": "Asheema",
+    "Age": 41,
+    "dept": ".net"
+
+
+
+  },
+  {
+    "id": 234,
+    "name": "Cheena",
+    "Age": 52,
+    "dept": "AWS"
+
+  },
+  {
+    "id": 345,
+    "name": "Reshman",
+    "Age": 24,
+    "dept": "EE"
+
+  }
+ 
+
+
+]
